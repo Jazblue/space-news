@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "date": "2026-12-13",
+      "file": "2026-12-13.md",
+      "title": "Weekly Space News — December 13, 2026",
+      "summary": "This week's highlights included BepiColombo orbiter separation, Roman telescope images, and Artemis kick stage planning."
+    },
+    {
+      "date": "2026-11-08",
+      "file": "2026-11-08.md",
+      "title": "Weekly Space News — November 8, 2026",
+      "summary": "NASA announces CLPS-2 lunar awards and PROMISE rover; ESCAPADE spacecraft execute Earth flybys for Mars; SpaceX launches USSF-432; ISS completes IROSA power upgrade."
+    },
+    {
       "date": "2026-11-01",
       "file": "2026-11-01.md",
       "title": "Weekly Space News \u2014 November 1, 2026",
