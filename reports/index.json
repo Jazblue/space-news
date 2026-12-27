@@ -1,6 +1,12 @@
 {
   "reports": [
     {
+      "date": "2026-12-27",
+      "file": "2026-12-27.md",
+      "title": "Weekly Space News — December 27, 2026",
+      "summary": "Starship Flight 16 becomes the first fully recovered orbital launch system after a double tower catch, the ISS runs emergency Christmas spacewalks over a cooling failure, and ten launches all succeed."
+    },
+    {
       "date": "2026-12-20",
       "file": "2026-12-20.md",
       "title": "Weekly Space News — December 20, 2026",
@@ -21,20 +27,20 @@
     {
       "date": "2026-11-01",
       "file": "2026-11-01.md",
-      "title": "Weekly Space News \u2014 November 1, 2026",
+      "title": "Weekly Space News — November 1, 2026",
       "summary": "SpaceX completes first orbital Starship flight, JAXA launches MMX Mars moon sample return, NASA crew exchanges at ISS, Artemis III acceleration plans, NROL-97 Falcon Heavy debut, SDA Tranche 1 launches, Webb telescope exoplanet discoveries."
     },
     {
       "date": "2026-11-01",
       "file": "2026-11-01.md",
-      "title": "Weekly Space News \u2014 November 1, 2026",
+      "title": "Weekly Space News — November 1, 2026",
       "summary": "SpaceX completes first orbital Starship flight, JAXA launches MMX Mars moon sample return, NASA crew exchanges at ISS, Artemis III acceleration plans, NROL-97 Falcon Heavy debut, SDA Tranche 1 launches, Webb telescope exoplanet discoveries."
     },
     {
       "date": "2026-10-26",
       "file": "2026-10-26.md",
       "summary": "Major developments across NASA's Artemis programme, SpaceX Starship plans, ESA milestones, and Japan's Mars moon sample return mission.",
-      "title": "Weekly Space News \u2014 October 26, 2026"
+      "title": "Weekly Space News — October 26, 2026"
     }
   ]
 }
